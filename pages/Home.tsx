@@ -110,7 +110,7 @@ const Home = () => {
           </div>
           <div className="space-y-3 sm:space-y-4">
             <h1 className="serif-font text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-9xl font-black tracking-tighter leading-[0.85] px-2" style={{ color: '#242423' }}>
-              <span className="animate-sanctuary-glow" style={{ color: '#ff4e00' }}>Sanctuary</span>
+              <span className="animate-digilib-glow" style={{ color: '#ff4e00' }}>DigiLib</span>
             </h1>
             <div className="flex items-center justify-center gap-2 sm:gap-4 opacity-40">
               <div className="h-[1px] w-4 sm:w-6 md:w-8" style={{ background: '#242423' }}></div>
@@ -184,7 +184,7 @@ const Home = () => {
         {[
           { icon: ShieldCheck, color: '#242423', accent: '#fefcf0', title: 'Your Strength', text: 'You are a masterpiece of resilience, still in progress.' },
           { icon: Moon, color: '#ff4e00', accent: 'rgba(255, 78, 0, 0.1)', title: 'Midnight Muse', text: 'The stars witness your growth every time you turn a page.' },
-          { icon: Heart, color: '#fb4c42', accent: 'rgba(251, 76, 66, 0.1)', title: 'Sanctuary', text: 'This space belongs to you. No noise, no haste, just peace.' },
+          { icon: Heart, color: '#fb4c42', accent: 'rgba(251, 76, 66, 0.1)', title: 'DigiLib', text: 'This space belongs to you. No noise, no haste, just peace.' },
           { icon: Star, color: '#242423', accent: '#f4f9e9', title: 'Bright Spirit', text: 'Your light shines through the words of every story you read.' }
         ].map((item, idx) => (
           <div key={idx} className="group rounded-2xl sm:rounded-[2.5rem] md:rounded-[3rem] p-8 sm:p-12 md:p-16 flex flex-col items-center text-center space-y-6 sm:space-y-8 border transition-all duration-1000 shadow-sm hover:shadow-2xl" style={{ background: '#fefcf0', borderColor: 'rgba(255, 78, 0, 0.2)' }} onMouseEnter={(e) => e.currentTarget.style.borderColor = 'rgba(255, 78, 0, 0.4)'} onMouseLeave={(e) => e.currentTarget.style.borderColor = 'rgba(255, 78, 0, 0.2)'}>

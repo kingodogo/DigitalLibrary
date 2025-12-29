@@ -309,7 +309,7 @@ const Reader = () => {
           onMouseLeave={(e) => e.currentTarget.style.color = '#242423'}
         >
           <ArrowLeft className="w-5 h-5 group-hover:-translate-x-2 transition-transform" />
-          <span className="serif-font text-xs font-black uppercase tracking-[0.5em]">Sanctuary</span>
+          <span className="serif-font text-xs font-black uppercase tracking-[0.5em]">DigiLib</span>
         </button>
 
         <div className="flex flex-col items-center text-center">
@@ -447,7 +447,7 @@ const Reader = () => {
 
       <footer className="p-8 flex items-center justify-center gap-8 text-[11px] uppercase tracking-[0.8em] font-black opacity-40 z-20">
         <Heart className="w-5 h-5 animate-pulse" fill="currentColor" style={{ color: '#ff4e00' }} />
-        <span style={{ color: '#242423' }}>Sanctuary</span>
+        <span style={{ color: '#242423' }}>DigiLib by Kingo</span>
         <div className="w-2 h-2 rounded-full shadow-lg" style={{ background: '#fb4c42' }}></div>
         <span style={{ color: '#242423' }}>Section {page + 1}</span>
         <Heart className="w-5 h-5 animate-pulse" fill="currentColor" style={{ color: '#ff4e00' }} />

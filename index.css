@@ -149,7 +149,7 @@ h1, h2, h3, .serif-font {
   animation: heartbeat 1.5s ease-in-out infinite;
 }
 
-@keyframes sanctuaryGlow {
+@keyframes digilibGlow {
   0%, 100% {
     text-shadow: 0 0 10px rgba(255, 78, 0, 0.3),
                  0 0 20px rgba(255, 78, 0, 0.2),
@@ -164,8 +164,8 @@ h1, h2, h3, .serif-font {
   }
 }
 
-.animate-sanctuary-glow {
-  animation: sanctuaryGlow 3s ease-in-out infinite;
+.animate-digilib-glow {
+  animation: digilibGlow 3s ease-in-out infinite;
   display: inline-block;
 }
 

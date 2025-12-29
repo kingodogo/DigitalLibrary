@@ -88,8 +88,8 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
             <div className="absolute inset-0 blur-xl rounded-full animate-pulse" style={{ background: 'rgba(255, 78, 0, 0.3)' }}></div>
           </div>
           <div className="flex flex-col -space-y-1">
-            <span className="serif-font text-xl md:text-2xl lg:text-3xl font-black tracking-tighter" style={{ color: '#242423' }}>Sanctuary</span>
-            <span className="text-[7px] md:text-[8px] uppercase tracking-[0.4em] md:tracking-[0.6em] font-black hidden sm:block" style={{ color: '#fb4c42' }}>Your Digital Library ❤️</span>
+            <span className="serif-font text-xl md:text-2xl lg:text-3xl font-black tracking-tighter" style={{ color: '#242423' }}>DigiLib</span>
+            <span className="text-[7px] md:text-[8px] uppercase tracking-[0.4em] md:tracking-[0.6em] font-black hidden sm:block" style={{ color: '#fb4c42' }}>by Kingo ❤️</span>
           </div>
         </Link>
         

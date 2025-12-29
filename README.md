@@ -1,4 +1,4 @@
-# Sanctuary - Digital Library
+# DigiLib by Kingo - Digital Library
 
 A beautiful, modern digital library application built with React, TypeScript, and Vite. Read books, discover new stories, and manage your personal reading collection.
 
@@ -11,6 +11,7 @@ A beautiful, modern digital library application built with React, TypeScript, an
 - 📱 **Mobile Responsive** - Works perfectly on all devices
 - 🎨 **Beautiful Animations** - Falling flowers and smooth transitions
 - ❤️ **Personal Library** - Your own space to collect discovered books
+- 👑 **By Kingo** - Created with love and care
 
 ## Tech Stack
 
