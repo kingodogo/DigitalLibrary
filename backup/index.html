@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Safe Space for You</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="floating-elements">
+        <div class="floating-leaf leaf1">🍃</div>
+        <div class="floating-leaf leaf2">🍂</div>
+        <div class="floating-leaf leaf3">🌸</div>
+        <div class="floating-leaf leaf4">✨</div>
+    </div>
+    
+    <div id="app">
+        <div class="container">
+            <header class="header">
+                <h1 class="title">Your Cozy Reading Corner</h1>
+                <p class="subtitle">A safe space where you can just be</p>
+            </header>
+
+            <main class="main-content">
+            <section class="welcome-section">
+                <div class="book-illustration">
+                    <div class="book"></div>
+                </div>
+                <p class="welcome-text">You are safe here. Take your time. There's no rush.</p>
+            </section>
+
+            <section class="comfort-section">
+                <h2 class="section-title">Gentle Reminders</h2>
+                <div class="cards-container">
+                    <div class="comfort-card">
+                        <div class="card-icon">📖</div>
+                        <h3>You Are Enough</h3>
+                        <p>Just as you are, in this moment, you are enough. Your presence matters.</p>
+                    </div>
+                    <div class="comfort-card">
+                        <div class="card-icon">🌙</div>
+                        <h3>Bad Days Pass</h3>
+                        <p>Even the darkest nights end with a sunrise. This too shall pass.</p>
+                    </div>
+                    <div class="comfort-card">
+                        <div class="card-icon">💚</div>
+                        <h3>You're Not Alone</h3>
+                        <p>Even when it feels like it, there are people who care about you.</p>
+                    </div>
+                    <div class="comfort-card">
+                        <div class="card-icon">✨</div>
+                        <h3>Your Story Matters</h3>
+                        <p>Every chapter of your life, even the difficult ones, makes you who you are.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="quotes-section">
+                <h2 class="section-title">Words That Comfort</h2>
+                <div class="quote-container">
+                    <blockquote class="quote" id="quote">
+                        "Books are a uniquely portable magic."
+                    </blockquote>
+                    <p class="quote-author">— Stephen King</p>
+                    <button class="quote-btn" id="newQuote">Another Quote</button>
+                </div>
+            </section>
+
+            <section class="interactive-section">
+                <h2 class="section-title">A Quiet Moment</h2>
+                <div class="breathing-circle" id="breathingCircle">
+                    <div class="circle-inner">
+                        <p class="breathing-text" id="breathingText">Breathe In</p>
+                    </div>
+                </div>
+                <button class="breathing-btn" id="startBreathing">Start Breathing Exercise</button>
+            </section>
+
+            <section class="book-library-section">
+                <h2 class="section-title">Your Personal Library</h2>
+                <p class="library-subtitle">Curated collection of free books available to read</p>
+                
+                <div class="home-library-search">
+                    <input type="text" id="homeBookSearch" placeholder="Search books by title or author..." class="home-search-input">
+                </div>
+
+                <div class="home-library-filters">
+                    <button class="home-filter-btn active" data-category="all">All Books</button>
+                    <button class="home-filter-btn" data-category="comfort">Comforting Reads</button>
+                    <button class="home-filter-btn" data-category="classic">Classics</button>
+                    <button class="home-filter-btn" data-category="poetry">Poetry</button>
+                    <button class="home-filter-btn" data-category="fiction">Fiction</button>
+                </div>
+
+                <div class="home-library-container" id="homeLibraryContainer">
+                    <div class="loading-books">Loading books...</div>
+                </div>
+            </section>
+
+            <section class="reading-section">
+                <h2 class="section-title">Your Reading Sanctuary</h2>
+                <div class="reading-nook">
+                    <div class="bookshelf">
+                        <div class="book-spine" style="--delay: 0s"></div>
+                        <div class="book-spine" style="--delay: 0.1s"></div>
+                        <div class="book-spine" style="--delay: 0.2s"></div>
+                        <div class="book-spine" style="--delay: 0.3s"></div>
+                        <div class="book-spine" style="--delay: 0.4s"></div>
+                        <div class="book-spine" style="--delay: 0.5s"></div>
+                    </div>
+                    <p class="reading-text">In books, we find worlds where we can escape, heal, and discover ourselves again.</p>
+                </div>
+            </section>
+        </main>
+
+            <footer class="footer">
+                <p>Made with care and understanding</p>
+                <p class="footer-subtext">You deserve peace, comfort, and all the good things</p>
+            </footer>
+        </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
+
